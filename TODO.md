@@ -1,0 +1,2 @@
+- [x] Update sports.html to replace admin-section with sports-section and add detailed content including intro, activities, gallery with images, and benefits.
+- [ ] Verify the styling and layout after changes.
